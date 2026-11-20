@@ -1,0 +1,3 @@
+{
+  "_doc": "结单不使用请求体：对 /maintenance/applications/{application_id}/close 发 POST 即可，例如 POST /maintenance/applications/WO-DEMO-01/close"
+}

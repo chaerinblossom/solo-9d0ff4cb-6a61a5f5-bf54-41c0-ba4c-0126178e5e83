@@ -1,0 +1,9 @@
+{
+  "_expected_status": "approved",
+  "_doc": "同时停用 A1-D、A2-D：只有非保通设备 D 失联，保通设备全部可达，获批。",
+  "application_id": "WO-DEMO-02",
+  "links": [
+    {"a": "A1", "b": "D"},
+    {"a": "A2", "b": "D"}
+  ]
+}

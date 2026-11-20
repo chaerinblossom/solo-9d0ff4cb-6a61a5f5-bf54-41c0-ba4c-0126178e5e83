@@ -1,0 +1,8 @@
+{
+  "_expected_status": "approved",
+  "_doc": "单独停用 A1-C3：C3 仍可经 A2 接入，全部保通设备可达，获批。",
+  "application_id": "WO-DEMO-01",
+  "links": [
+    {"a": "A1", "b": "C3"}
+  ]
+}

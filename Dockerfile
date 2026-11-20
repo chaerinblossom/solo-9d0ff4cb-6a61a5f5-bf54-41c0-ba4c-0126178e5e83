@@ -2,7 +2,8 @@ FROM python:3.11-slim
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
-    PIP_NO_CACHE_DIR=1
+    PIP_NO_CACHE_DIR=1 \
+    MAINT_DB_PATH=/srv/data/maintenance.db
 
 WORKDIR /srv
 
@@ -10,6 +11,9 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
+COPY config ./config
+
+RUN mkdir -p /srv/data
 
 EXPOSE 8000
 

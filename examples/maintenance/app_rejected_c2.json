@@ -1,0 +1,8 @@
+{
+  "_expected_status": "rejected",
+  "_doc": "停用 A2-C2：C2 是单归属保通设备，唯一上联断开即与入口失联，被拒且不落库。",
+  "application_id": "WO-DEMO-03",
+  "links": [
+    {"a": "A2", "b": "C2"}
+  ]
+}

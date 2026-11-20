@@ -1,0 +1,8 @@
+{
+  "_expected_status": "rejected",
+  "_doc": "在 WO-DEMO-01（停 A1-C3）尚未结单时提交：C3 的两条接入链路全部断开，被拒。先结单 WO-DEMO-01 再提交则可获批。",
+  "application_id": "WO-DEMO-04",
+  "links": [
+    {"a": "A2", "b": "C3"}
+  ]
+}
